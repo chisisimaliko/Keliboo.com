@@ -1,2 +1,2 @@
 # Keliboo.com
-Tiyeni tipange ndalama zawulele mukangokwanisa kupanga invite anthu ikwana 10 muzapeza mphindu lochuluka 
+Tiyeni tipange ndalama zawulele mukangokwanisa kupanga invite anthu okwana 10 muzapeza mphindu lochuluka 
